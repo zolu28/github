@@ -1,1 +1,2 @@
-this is best read me file adn its  test
+i am a developer
+i can do any thing
